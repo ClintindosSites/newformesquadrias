@@ -108,7 +108,11 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
           </p>
 
           <div class="hero-buttons">
-            <a href="#" onclick="gtag_report_conversion()" class="btn-dourado">
+            <a
+              href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
+              onclick="gtag_report_conversion()"
+              class="btn-dourado"
+            >
               Fale no WhatsApp <i class="fab fa-whatsapp"></i
             ></a>
 
@@ -202,7 +206,7 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
                 <li>✔ Fechamento de áreas</li>
               </ul>
               <a
-                href="#"
+                href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
                 onclick="gtag_report_conversion()"
                 class="btn-servico"
               >
@@ -245,7 +249,11 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
           respeitando as necessidades da obra, o estilo arquitetônico e o melhor
           custo-benefício.
         </p>
-        <a href="#" onclick="gtag_report_conversion()" class="btn-dourado">
+        <a
+          href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
+          onclick="gtag_report_conversion()"
+          class="btn-dourado"
+        >
           Solicitar Orçamento
         </a>
       </div>
@@ -279,7 +287,7 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
                 com acabamento moderno, segurança e durabilidade.
               </p>
               <a
-                href="#"
+                href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
                 onclick="enviarWhatsApp(event, 'box')"
                 class="btn-dourado"
               >
@@ -303,7 +311,7 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
                 gourmet e integração de ambientes.
               </p>
               <a
-                href="#"
+                href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
                 onclick="enviarWhatsApp(event, 'slidedoor')"
                 class="btn-dourado"
               >
@@ -327,7 +335,7 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
                 ideais para sacadas, escadas e áreas externas.
               </p>
               <a
-                href="#"
+                href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
                 onclick="enviarWhatsApp(event, 'guarda-corpo')"
                 class="btn-dourado"
               >
@@ -355,7 +363,7 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
                 residências e empresas em Belo Horizonte.
               </p>
               <a
-                href="#"
+                href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
                 onclick="enviarWhatsApp(event, 'portas-e-janelas')"
                 class="btn-dourado"
               >
@@ -382,7 +390,7 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
                 proporcionando conforto e valorização do imóvel.
               </p>
               <a
-                href="#"
+                href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
                 onclick="enviarWhatsApp(event, 'fechamento-de-area')"
                 class="btn-dourado"
               >
@@ -408,7 +416,7 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
                 proporcionando conforto e valorização do imóvel.
               </p>
               <a
-                href="#"
+                href="https://wa.me/553196733778?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento"
                 onclick="enviarWhatsApp(event, 'espelho')"
                 class="btn-dourado"
               >
@@ -817,11 +825,11 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
     <script>
       const perguntas = document.querySelectorAll(".faq-pergunta");
 
-      perguntas.forEach((pergunta) => {
+      perguntas.forEach(pergunta => {
         pergunta.addEventListener("click", () => {
           const itemClicado = pergunta.parentElement;
 
-          perguntas.forEach((p) => {
+          perguntas.forEach(p => {
             const item = p.parentElement;
             if (item !== itemClicado) {
               item.classList.remove("active");
